@@ -1,33 +1,34 @@
 <div align="center">
 
-<img src="./gitsprout2.jpg" alt="Fruitcake Banner" width="520" />
+<img src="./gitsprout2.png" alt="Fruitcake Banner" width="520" />
 
 <br /><br />
 
 <table>
   <tr>
-    <td align="center" width="500">
+    <td align="center" width="520">
 
 <br />
 
-**soap or milo** &nbsp; 🧣  &nbsp; **he/him or any**
+**soap or milo** &nbsp; 🧣 &nbsp; **he/him or any**
 
 *baked fresh, for you !*
 <br />
 
-<img src="./gitsprout3.jpg" alt="Sprout" width="135" />
-&nbsp;&nbsp;&nbsp; 🍰 &nbsp;&nbsp;&nbsp;
-<img src="./gitsprout4.jpg" alt="Cosmo" width="135" />
+&nbsp;&nbsp;&nbsp;<img src="./gitsprout3.png" alt="Sprout" width="135" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ♡ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./gitsprout4.png" alt="Cosmo" width="135" />&nbsp;&nbsp;&nbsp;<br />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=12&duration=1&pause=999999&color=FE5655&center=true&vCenter=true&width=165&height=24&lines=We're+not+fixing+it%2C+are+we%3F" alt="We're not fixing it, are we?" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=12&duration=1&pause=999999&color=9D604E&center=true&vCenter=true&width=165&height=24&lines=Hehe-+Nope!" alt="Hehe- Nope!" />
 
-<br /><br />
+<br />
 
 ---
 
-**ᢉ𐭩 pt boundaries**
+**ღ pt information**
 
 *basic dni*  
-*w2i, i'm usually offtab*    
-*always cuddle + hide, unless specified otherwise !*
+*w2i, i'm usually offtab*  
+*always open to cuddle/hide*  
+*always open to kisses*  
+*dnc, but feel free to take inspo !*
 
 <br />
 
