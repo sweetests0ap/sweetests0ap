@@ -17,8 +17,9 @@
 
 &nbsp;&nbsp;&nbsp;<img src="./gitsprout3.png" alt="Sprout" width="135" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ♡ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./gitsprout4.png" alt="Cosmo" width="135" />&nbsp;&nbsp;&nbsp;<br />
 <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=12&duration=1&pause=999999&color=FE5655&center=true&vCenter=true&width=165&height=24&lines=We're+not+fixing+it%2C+are+we%3F" alt="We're not fixing it, are we?" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=12&duration=1&pause=999999&color=9D604E&center=true&vCenter=true&width=165&height=24&lines=Hehe-+Nope!" alt="Hehe- Nope!" />
-
 <br />
+
+<img src="./teamwork.png" width="110" />
 
 ---
 
@@ -31,5 +32,6 @@
 *dnc, but feel free to take inspo !*
 
 <br />
+
 
 </div>
