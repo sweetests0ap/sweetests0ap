@@ -23,13 +23,25 @@
 
 ---
 
-**ღ pt information**
+**ღ xtra info**
 
-*basic dni*  
-*w2i, i'm usually offtab*  
-*always open to cuddle/hide*  
-*always open to kisses*  
-*dnc, but feel free to take inspo !*
+‎ꫂ᭪݁  basic dni criteria  
+socially anxious / suspected audhd  
+mafioso yume ( sharing  
+transman and omnisexual  
+i promis. im a fun guy im just awkward
+<br />
+
+
+</div>
+
+---
+
+**ღ ponytown info**
+
+‎ꫂ᭪݁  w2i, im usually offtab  
+always welcome to c+h and kiss !!  
+dnc, but you're free to inspo !    
 
 <br />
 
