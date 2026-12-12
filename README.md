@@ -46,5 +46,19 @@ dnc, but you're free to inspo !
 
 <br />
 
+<details>
+  <summary> <b> art of my son </b> </summary>
+  <br>
+  
+  
+  <img src="LINK_TO_IMAGE_1" width="400">
+  <br><br>
+  <img src="LINK_TO_IMAGE_2" width="400">
+  <br><br>
+  <img src="LINK_TO_IMAGE_3" width="400">
+  
+
+</details>
+
 
 </div>
