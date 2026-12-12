@@ -47,7 +47,7 @@ dnc, but you're free to inspo !
 <br />
 
 <details>
-  <summary> <b> art of my son </b> </summary>
+  <summary> <b> art of my son (all mine) </b> </summary>
   <br>
   
   
